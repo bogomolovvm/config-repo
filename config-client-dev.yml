@@ -1,0 +1,4 @@
+app:
+  greeting: "Hello from DEV config!"
+  db-url: "jdbc:postgresql://dev-host:5432/orders"
+  max-connections: 10
